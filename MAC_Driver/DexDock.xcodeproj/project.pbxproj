@@ -1,0 +1,273 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		FA05953773194074B948338F /* DexDockApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE5AD7D23A42412795A6EF49 /* DexDockApp.swift */; };
+		32CD0410E7D845A19BC55BD2 /* DexDockConsoleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E3E49AEBB0C46C590354EE3 /* DexDockConsoleView.swift */; };
+		938C95ED4D1B405988BCA6C1 /* DexDockServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC611DD052A3445DA39EA37F /* DexDockServer.swift */; };
+		C6A784423BDE41E8A6EA07B7 /* ScreenCaptureBroadcaster.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EFE24EA25024ECAB7A7083B /* ScreenCaptureBroadcaster.swift */; };
+		B8E374BDB5084AA7A3E1882A /* VideoToolboxEncoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4191C5A714AA4B6592A7023B /* VideoToolboxEncoder.swift */; };
+		83C109ACD40D43B2AF208F13 /* TCPInputServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = A37162EC09DB4D2B9F984F7D /* TCPInputServer.swift */; };
+		DB564CFA23954876B10C35A9 /* InputInjector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E2042495DCB4173940FA1D8 /* InputInjector.swift */; };
+		15E7F05620944D5DA87D40DA /* UDPVideoBroadcaster.cpp in Sources */ = {isa = PBXBuildFile; fileRef = EE3B0D2245B64F94BC8EE54A /* UDPVideoBroadcaster.cpp */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		2D130B5E0CDA44E992FEB28F /* DexDock.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DexDock.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BE5AD7D23A42412795A6EF49 /* DexDockApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/DexDock/DexDockApp.swift"; sourceTree = "<group>"; };
+		3E3E49AEBB0C46C590354EE3 /* DexDockConsoleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/DexDock/DexDockConsoleView.swift"; sourceTree = "<group>"; };
+		AC611DD052A3445DA39EA37F /* DexDockServer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/DexDock/DexDockServer.swift"; sourceTree = "<group>"; };
+		5EFE24EA25024ECAB7A7083B /* ScreenCaptureBroadcaster.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/DexDock/ScreenCaptureBroadcaster.swift"; sourceTree = "<group>"; };
+		4191C5A714AA4B6592A7023B /* VideoToolboxEncoder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/DexDock/VideoToolboxEncoder.swift"; sourceTree = "<group>"; };
+		A37162EC09DB4D2B9F984F7D /* TCPInputServer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/DexDock/TCPInputServer.swift"; sourceTree = "<group>"; };
+		2E2042495DCB4173940FA1D8 /* InputInjector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/DexDock/InputInjector.swift"; sourceTree = "<group>"; };
+		EE3B0D2245B64F94BC8EE54A /* UDPVideoBroadcaster.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = "Sources/CUDPBroadcaster/UDPVideoBroadcaster.cpp"; sourceTree = "<group>"; };
+		D45483583AB74FF2B1A772B0 /* UDPVideoBroadcaster.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Sources/CUDPBroadcaster/UDPVideoBroadcaster.hpp"; sourceTree = "<group>"; };
+		AB6281809FD442AE985E3B44 /* UDPBroadcasterBridge.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Sources/CUDPBroadcaster/include/UDPBroadcasterBridge.h"; sourceTree = "<group>"; };
+		6D9C417DD3E047EC9C180C5D /* DexDock-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "DexDock-Bridging-Header.h"; sourceTree = "<group>"; };
+		647804CAAE784A17AA96B0AC /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info.plist"; sourceTree = "<group>"; };
+		3FE7DADF2FAF4543B34511BE /* DexDock.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "DexDock.entitlements"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		223D53E176F247C4A9375116 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2419B3D2B7904671B2C9B896 = {
+			isa = PBXGroup;
+			children = (
+				BE5AD7D23A42412795A6EF49 /* file */,
+				3E3E49AEBB0C46C590354EE3 /* file */,
+				AC611DD052A3445DA39EA37F /* file */,
+				5EFE24EA25024ECAB7A7083B /* file */,
+				4191C5A714AA4B6592A7023B /* file */,
+				A37162EC09DB4D2B9F984F7D /* file */,
+				2E2042495DCB4173940FA1D8 /* file */,
+				EE3B0D2245B64F94BC8EE54A /* file */,
+				D45483583AB74FF2B1A772B0 /* file */,
+				AB6281809FD442AE985E3B44 /* file */,
+				6D9C417DD3E047EC9C180C5D /* file */,
+				647804CAAE784A17AA96B0AC /* file */,
+				3FE7DADF2FAF4543B34511BE /* file */,
+				4C4EBBCCB70945B8A58E038F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		4C4EBBCCB70945B8A58E038F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2D130B5E0CDA44E992FEB28F /* DexDock.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		9FCB0AEE0A3748AE845ADBD4 /* DexDock */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BC6A0530FED342EBB40D6345 /* Build configuration list for PBXNativeTarget "DexDock" */;
+			buildPhases = (
+				DB1103E4A7984A51A2862060 /* Sources */,
+				223D53E176F247C4A9375116 /* Frameworks */,
+				821496788FDB4CF58E39B1A3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DexDock;
+			productName = DexDock;
+			productReference = 2D130B5E0CDA44E992FEB28F /* DexDock.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F9800A625E9D4AE196494C3B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					9FCB0AEE0A3748AE845ADBD4 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 5F03854877C54BCF8DD2C009 /* Build configuration list for PBXProject "DexDock" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 2419B3D2B7904671B2C9B896;
+			productRefGroup = 4C4EBBCCB70945B8A58E038F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				9FCB0AEE0A3748AE845ADBD4 /* DexDock */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		821496788FDB4CF58E39B1A3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		DB1103E4A7984A51A2862060 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FA05953773194074B948338F /* in Sources */,
+				32CD0410E7D845A19BC55BD2 /* in Sources */,
+				938C95ED4D1B405988BCA6C1 /* in Sources */,
+				C6A784423BDE41E8A6EA07B7 /* in Sources */,
+				B8E374BDB5084AA7A3E1882A /* in Sources */,
+				83C109ACD40D43B2AF208F13 /* in Sources */,
+				DB564CFA23954876B10C35A9 /* in Sources */,
+				15E7F05620944D5DA87D40DA /* in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		EC086FE4DD2E42E1AA1C8B9F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++17";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				ENABLE_PREVIEWS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		B5D9B6F86FFE4B5092141E8B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++17";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				ENABLE_PREVIEWS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		0090A8E2425848459F93A0E4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = DexDock.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework", "ScreenCaptureKit",
+					"-framework", "VideoToolbox",
+					"-framework", "CoreGraphics",
+					"-framework", "Network",
+					"-framework", "CoreMedia",
+					"-framework", "CoreVideo",
+					"-framework", "AppKit",
+					"-framework", "SwiftUI"
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.dexdock.DexDock;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_OBJC_BRIDGING_HEADER = "DexDock-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		B436B72788F14934ADE4A290 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = DexDock.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework", "ScreenCaptureKit",
+					"-framework", "VideoToolbox",
+					"-framework", "CoreGraphics",
+					"-framework", "Network",
+					"-framework", "CoreMedia",
+					"-framework", "CoreVideo",
+					"-framework", "AppKit",
+					"-framework", "SwiftUI"
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.dexdock.DexDock;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_OBJC_BRIDGING_HEADER = "DexDock-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		5F03854877C54BCF8DD2C009 /* Build configuration list for PBXProject "DexDock" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EC086FE4DD2E42E1AA1C8B9F /* Debug */,
+				B5D9B6F86FFE4B5092141E8B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BC6A0530FED342EBB40D6345 /* Build configuration list for PBXNativeTarget "DexDock" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0090A8E2425848459F93A0E4 /* Debug */,
+				B436B72788F14934ADE4A290 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = F9800A625E9D4AE196494C3B /* Project object */;
+}
